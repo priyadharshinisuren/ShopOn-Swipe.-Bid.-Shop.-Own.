@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="description" content="ShopOn – live auctions, swipe-to-bid and shoppable videos." />
+<meta name="theme-color" content="#0B0B0B" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<link rel="icon" type="image/svg+xml" href="/icon.svg" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<title>ShopOn – Swipe. Bid. Shop. Own.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+body{margin:0;background:#0B0B0B}
+#splash{position:fixed;inset:0;background:#0B0B0B;display:grid;place-items:center;z-index:99;transition:opacity .4s}
+#splash.hide{opacity:0;pointer-events:none}
+#splash div{text-align:center;font:800 42px "Baloo 2",system-ui,sans-serif;color:#fff}
+#splash img{display:block;margin:0 auto 14px;width:104px;height:104px;border-radius:26px;animation:pop .8s ease-out}
+#splash i{font-style:normal;color:#C6FF00}
+#splash small{display:block;font:500 13px "DM Sans",system-ui,sans-serif;color:#9C9C9C;letter-spacing:.18em;text-transform:uppercase;margin-top:4px}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+@media(prefers-reduced-motion:reduce){#splash img{animation:none}}
+</style>
+</head>
+<body>
+<div id="splash"><div><img src="/icon.svg" alt="" />Shop<i>On</i><small>Swipe. Bid. Shop. Own.</small></div></div>
+<div id="root"></div>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

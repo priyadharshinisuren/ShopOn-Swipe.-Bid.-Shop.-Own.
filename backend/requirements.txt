@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pyjwt
+pydantic[email]
+anthropic
+bcrypt
+python-multipart
+httpx

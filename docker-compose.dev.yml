@@ -1,0 +1,9 @@
+# Development: database only (run the API and frontend on your machine).
+services:
+  db:
+    image: postgres:16
+    environment: { POSTGRES_USER: shopon, POSTGRES_PASSWORD: shopon, POSTGRES_DB: shopon }
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+volumes:
+  pgdata:
